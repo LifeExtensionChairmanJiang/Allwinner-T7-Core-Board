@@ -1,0 +1,1 @@
+# Allwinner-T7-Core-Board
